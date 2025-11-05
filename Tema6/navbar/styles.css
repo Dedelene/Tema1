@@ -1,0 +1,31 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+#navbar {
+    background-color: #333;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 10px 0;
+}
+#navbar ul {
+    display: flex;
+    list-style-type: none;
+    gap: 15px
+}
+
+#navbar a {
+    display: block;
+    padding: 8px 14px;
+    background-color: black;
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+}
+
+#navbar a:hover {
+    background-color: #555;
+}

@@ -1,0 +1,8 @@
+#box {
+    padding: 20px;
+}
+
+#check:checked{
+    outline: 3px solid red;
+    outline-offset: -2px;
+}

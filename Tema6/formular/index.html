@@ -1,0 +1,120 @@
+<html>
+    <head>
+        <title>Form</title>
+        <style>
+            * {
+                margin: 0;
+                padding: 0;
+                box-sizing: border-box;
+                font-family: system-ui, -apple-system, Segoe UI, Roboto, "Helvetica Neue", Arial, "Noto Sans", "Liberation Sans", sans-serif;;
+                
+            }
+            body {
+                position: relative;
+                display: flex;
+                align-items: center;
+                flex-direction: column;
+                margin: 30px;
+                line-height: 1.45;
+            }
+            #app-wrapper {
+                max-width: 760px;
+                padding: 0 16px;
+                margin: 32px auto;
+            }
+            #form {
+                padding: 20px;
+                background-color: #f2f2f2;
+                border-radius: 10px;
+                box-shadow: 0 10px 10px 10px rgba(0,0,0,.06), 0 16px 20px 10px rgba(0,0,0,.04);
+            }
+
+            h2{
+                margin: 0 0 15px 15px;
+            }
+
+            .field {
+                margin-bottom: 20px;
+            }
+
+            label {
+                display: block;
+                margin-bottom: 10px;
+                font-weight: 600;
+                color: #444;
+            }
+
+            input[type="text"],
+            select,
+            textarea {
+                width: 100%;
+                border: 1px solid grey;
+                border-radius: 5px;
+                padding: 12px 14px;
+                font-size: 16px;
+                outline: none;
+                transition: border-color .15s ease, box-shadow .15s ease;
+            }
+
+            textarea {
+                min-width: 400px;
+                min-height: 110px;
+            }
+
+            input::placeholder,
+            textarea::placeholder {
+                color: #9aa0a6;
+            }
+
+            #btn {
+                margin: 10px;
+                padding: 6px;
+                background-color: #14a24a;
+                color: white;
+                border: none;
+                border-radius: 5px;
+                cursor: pointer;
+                box-shadow: 0 6px 10px rgba(0,0,0,.06), 0 6px 20px rgba(0,0,0,.04);
+            }
+
+            #btn:hover {
+                background-color: #11803c;
+            }
+
+            
+        </style>
+    </head>
+    <body>
+        <div id="app-wrapper">
+            <h2>Contact Form</h2>
+            <div id="form">
+                <div class="field">
+                    <label for="fname">First Name</label>
+                    <input id="fname" type="text" placeholder="Your name...">
+                </div>
+                <div class="field">
+                    <label for="lname">Last name</label>
+                    <input id="lname" type="text" placeholder="Your last name...">
+                </div>
+                <div class="field">
+                    <label for="country">Country</label>
+                    <input list="countries" id="country" name="country" placeholder="Choose or write a country..">
+
+                    <datalist id="countries">
+                    <option value="Hungary">
+                    <option value="Romania">
+                    <option value="Bulgaria">
+                    <option value="Serbia">
+                    <option value="Austria">
+                    <option value="Germany">
+                    </datalist>
+                </div>
+                <div class="field">
+                    <label for="subject">Subject</label>
+                    <textarea id="subject" placeholder="Write something..."></textarea>
+                </div>
+                <button id="btn">Submit</button>
+            </div>
+        </div>
+    </body>
+</html>
